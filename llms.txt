@@ -1,0 +1,25 @@
+# Zain Ul Abdeen (zainroot3)
+
+> Penetration tester and security researcher from Sialkot, Pakistan, also known online as zainroot3. Self-taught since 2022, focused on web application security, XSS, bug bounty and responsible disclosure. Author of a published GitHub security advisory for Poweradmin.
+
+This is a one-page personal portfolio. Findings from private bug bounty programs are not published until the programs allow disclosure.
+
+## Published work
+
+- [GHSA-7fw5-qphw-gh3v](https://github.com/poweradmin/poweradmin/security/advisories/GHSA-7fw5-qphw-gh3v): Poweradmin non-constant-time comparison of secrets (CWE-208), severity Low (CVSS 3.7), patched in 4.2.6, 4.3.5 and 4.4.1. No CVE assigned.
+
+## Open-source security tools
+
+- [xss-listener](https://github.com/zainroot3/xss-listener): Python XSS callback listener for networks behind CGNAT.
+- [SubDomainFinder](https://github.com/zainroot3/SubDomainFInder): Python subdomain discovery for recon.
+- [zain-network](https://github.com/zainroot3/zain-network): Bash network configuration and monitoring tool.
+
+## Projects
+
+- [Infinitum Boxing](https://infinitumboxing.online): website for a boxing gear manufacturing brand in Sialkot.
+
+## Profiles
+
+- [Portfolio](https://zainroot3.me/)
+- [GitHub](https://github.com/zainroot3)
+- [LinkedIn](https://linkedin.com/in/zainroot3)
